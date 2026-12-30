@@ -1,0 +1,12 @@
+federation:
+  mode: baseline_pixpnet
+config: configs/protonets/paper/cub3_flipix_standard_full.yaml
+experiment-name: fedpix_cub3_full_42
+num-clients: 4
+num-rounds: 10
+num-workers: 11
+client-root-template: data/federation/cub3/client_{client_id}
+assignments-json: data/cub3_featureskew/assignments_featureskew_labeliid_n4.json
+output-root: logs/federated/fedpix
+local-epochs: 10
+warmup-epochs-first-round: 0

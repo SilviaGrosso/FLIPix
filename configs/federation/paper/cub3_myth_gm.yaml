@@ -1,0 +1,10 @@
+federation:
+  mode: myth_gm
+config: configs/protonets/paper/cub3_myth_full.yaml
+experiment-name: myth_gm_cub3_full_42
+num-clients: 4
+num-rounds: 10
+num-workers: 11
+client-root-template: data/federation/cub3/client_{client_id}
+assignments-json: data/cub3_featureskew/assignments_featureskew_labeliid_n4.json
+output-root: logs/federated/myth_gm

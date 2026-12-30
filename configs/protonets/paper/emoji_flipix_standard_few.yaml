@@ -1,0 +1,43 @@
+seed: 42
+dataset:
+  name: EMOJI
+  augment-factor: 4
+  few-examples: 10
+  few-examples-seed: 23
+model:
+  name: protonet
+  init-weights: true
+  feature-extractor: vgg11_bn
+  feature-layer: maxpool4
+  pretrained: true
+  num-prototypes: 9
+  prototype-dim: 192
+  prototype-kernel-size: 1
+  prototype-activation: log
+  add-on-layers-type: regular
+  epsilon: 1.0e-06
+  learn-prototypes: true
+  class-specific: true
+  readout-type: proto
+  distance: l2
+optimizer:
+  name: adam
+  lr: 0.003
+  fine-tune-lr: 0.0001
+  readout-lr: 0.0001
+  weight-decay: 0.001
+  warmup-period: 5
+  lr-scheduler: cosine
+train:
+  epochs: 10
+  push-prototypes: true
+  push-every: 5
+  readout-push-epochs: 2
+  batch-size: 16
+  no-checkpoint: true
+  drop-last: false
+  push-duplicate-filter: sample
+loss:
+  xent: 1.0
+  cluster: 0
+  separation: 0

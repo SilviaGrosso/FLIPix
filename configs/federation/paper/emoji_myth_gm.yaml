@@ -1,0 +1,10 @@
+federation:
+  mode: myth_gm
+config: configs/protonets/paper/emoji_myth_full.yaml
+experiment-name: myth_gm_emoji_full_42
+num-clients: 4
+num-rounds: 10
+num-workers: 11
+client-root-template: data/federation/emoji/client_{client_id}
+assignments-json: data/emoji_featureskew_bg/assignments_featureskew_labeliid_n4.json
+output-root: logs/federated/myth_gm

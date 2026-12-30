@@ -1,0 +1,13 @@
+federation:
+  mode: baseline_pixpnet
+config: configs/protonets/paper/emoji_flipix_standard_full.yaml
+experiment-name: lonly_emoji_full_42
+num-clients: 4
+num-rounds: 1
+num-workers: 11
+client-root-template: data/federation/emoji/client_{client_id}
+assignments-json: data/emoji_featureskew_bg/assignments_featureskew_labeliid_n4.json
+output-root: logs/federated/lonly
+local-epochs: 100
+warmup-epochs-first-round: 0
+save-local-every: 10
